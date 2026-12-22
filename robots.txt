@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://katigarage.github.io/Kati-garage-scrap-/sitemap.xml
