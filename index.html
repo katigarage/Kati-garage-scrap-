@@ -106,6 +106,51 @@ footer{margin-top:44px;border-top:1px solid var(--line);background:#03050a;paddi
 .premium .chips span{border-color:rgba(245,184,30,.35)}
 .bigstars{font-size:clamp(30px,8vw,44px);color:var(--gold);letter-spacing:4px;line-height:1.1}
 .revgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}
+
+/* Compact premium sizing — Ahmad 28 Dec: likhai aur saman thora chota, saaf aur premium */
+:root{--r:16px}
+body{font-size:15.5px;line-height:1.48;padding-bottom:76px}
+.wrap{width:min(1080px,100% - 28px)}
+.hbar{gap:10px;padding:8px 0}.logo{width:46px;height:46px;border-radius:12px}
+.hero .in{padding:34px 0 28px}.pill{padding:6px 11px;font-size:12.5px}
+h1{font-size:clamp(34px,8vw,60px);line-height:1.05;margin:13px 0 8px;letter-spacing:-.4px}
+.sub{font-size:clamp(15.5px,4vw,19px);line-height:1.45}
+.stars{margin:13px 0 3px;font-size:15px}.open{margin:5px 0 16px}
+.cta{gap:10px;max-width:520px}.btn{min-height:54px;border-radius:14px;font-size:16px;padding:10px 9px;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.trust{gap:7px;margin-top:16px}.trust span{padding:6px 10px;font-size:12.5px}
+section{padding:30px 0 4px}h2{font-size:clamp(24px,6vw,34px);line-height:1.12;letter-spacing:-.3px}
+.lead{margin:7px 0 16px;font-size:15px;line-height:1.5}
+.grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}
+.card{border-radius:16px;padding:16px 14px;box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.card .ic{font-size:28px;margin-bottom:7px}.card h3{font-size:16.5px;margin-bottom:4px}.card p{font-size:13.5px;line-height:1.45}
+.card .tag{top:10px;inset-inline-end:10px;font-size:10.5px;padding:2px 8px}
+.split{gap:14px}.photo{border-radius:18px}.photo figcaption{padding:22px 14px 10px;font-size:14.5px}
+.checks{gap:8px;margin:11px 0;font-size:15px}
+.chips{gap:7px}.chips span{padding:8px 13px;font-size:14px}
+.gal{gap:9px}.gal figure{border-radius:14px}
+form{border-radius:18px;padding:18px 15px;gap:10px}label{font-size:14px}
+input,select,textarea{border-radius:12px;padding:12px;font-size:15.5px}.small{font-size:12.5px}
+.info{gap:11px}.info .card p{font-size:15px}.info .card p span{font-size:13px}
+details{border-radius:14px;padding:13px 15px;margin-bottom:8px}summary{font-size:15.5px}details p{margin-top:6px;font-size:14.5px}
+footer{margin-top:34px;padding:26px 0 16px}.socials{gap:7px;margin:14px 0}.socials a{padding:8px 13px;font-size:13.5px}
+.sticky{padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px}.sticky a{min-height:50px;border-radius:13px;font-size:15px}
+.premium{border-radius:18px;padding:20px 16px}.bigstars{font-size:clamp(26px,7vw,36px);letter-spacing:3px}
+.revgrid{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:11px;margin:13px 0}
+[dir="rtl"] .lead,[dir="rtl"] .card p,[dir="rtl"] details p{line-height:1.65}
+@media(max-width:700px){
+ body{font-size:15px;padding-bottom:70px}.wrap{width:calc(100% - 24px)}
+ .hero .in{padding:28px 0 24px}h1{font-size:clamp(30px,8.6vw,38px);margin:11px 0 7px}
+ .sub{font-size:15.5px}.stars{font-size:14.5px}.cta{gap:9px}.btn{min-height:50px;font-size:15.5px;border-radius:14px}
+ section{padding:26px 0 2px}h2{font-size:clamp(23px,6.4vw,28px)}.lead{font-size:14.5px;margin-bottom:14px}
+ .grid{grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:9px}.card{padding:14px 12px}.card .ic{font-size:25px}.card h3{font-size:15.5px}.card p{font-size:13px}
+ .checks{font-size:14.5px}.chips span{padding:7px 11px;font-size:13px}.gal{gap:8px}
+ form{padding:16px 13px}.premium{padding:17px 14px}.sticky a{min-height:48px;font-size:14.5px}
+}
+@media(max-width:380px){
+ h1{font-size:29px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:13px 11px}.card h3{font-size:15px}
+ .btn{font-size:15px}.chips span{font-size:12.5px;padding:7px 10px}
+}
+
 </style>
 </head>
 <body>
